@@ -11,4 +11,4 @@ If the instruction requires a constant, it will choose a number generated from a
 # How are constants generated in the `CUSTOM_NUM` option ?
 To generate integers, RNG will draw results from a uniform distribution of integers from the lower bound `INT_LB` to the upper bound `INT_HB`.
 
-To generate a float, RNG will draw an integer from a uniform distribution of integers from the lower bound `FLOAT_LB` to the upper bound `FLOAT_HB`. It then converts that number to `float` and divides it by `FLOAT_DECIMAL`. The result is store as `float` type.
+To generate a float, RNG will draw an integer from a uniform distribution of integers from the lower bound `FLOAT_LB` to the upper bound `FLOAT_HB`. It then converts that number to `float` and divides it by `FLOAT_DECIMAL`. The result is stored as `float` type.
