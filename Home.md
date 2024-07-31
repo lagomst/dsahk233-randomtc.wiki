@@ -2,6 +2,7 @@ Welcome to the dsahk233-randomtc wiki! (WIP)
 
 # How does the local array work ?
 The local array has variable a vector `arr` to keep track of elements' type, and a variable `len` to store number of elements. Indexes in array are stored sequentially. If store instructions are called when the array isn't full yet, it will add a new variable at index `len` and increment `len` by one. Array's index starts at 0.
+
 When loading a variable, the array will choose randomly among its eligible indexes depending on the load instruction and variable type. Indexes are chosen in a uniform distribution fashion.
 
 # What generator and seed are used to generate random numbers ?
